@@ -1,0 +1,71 @@
+# =========================
+# Environments & Secrets
+# =========================
+.env
+.venv
+env/
+venv/
+ENV/
+
+# =========================
+# Python Cache & Bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Machine Learning Models
+# =========================
+# It is highly recommended to keep large model files out of standard Git. 
+# If you must track them, look into Git LFS (Large File Storage).
+*.joblib
+*.keras
+*.h5
+*.pb
+*.tflite
+ml_models/logs/
+training-log-data/
+ml_models/user_models/
+
+# =========================
+# Logs and Databases
+# =========================
+*.log
+*.sqlite3
+*.db
+
+# =========================
+# IDEs and Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.pydevproject
+
+# =========================
+# Vercel & Deployment Cache
+# =========================
+.vercel/
+
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+scripts/docker_database.py
+
+training-log-data/
+Dockerfile
+vercel.json
